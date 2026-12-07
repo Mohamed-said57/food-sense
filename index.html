@@ -16,37 +16,60 @@
 </head>
 <body>
 
+<!-- thin utility bar, narrowest phones only -->
+<div class="utility">
+  <a href="#">Sign in</a><span>|</span>
+  <a href="#">Join</a><span>|</span>
+  <a href="#">About</a><span>|</span>
+  <a href="#">Help</a>
+</div>
+
 <div class="page">
 
-  <!-- top bar: only on phone / tablet -->
+  <!-- top bar: phones and tablets -->
   <header class="topbar">
     <a class="logo logo--sm" href="#">food sense</a>
+
+    <nav class="topnav">
+      <a href="#"><i class="fa-solid fa-book-open"></i><span>Browse</span></a>
+      <a href="#"><i class="fa-solid fa-list"></i><span>My Lists</span></a>
+      <a href="#"><i class="fa-solid fa-tag"></i><span>Recipes</span></a>
+    </nav>
+
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
       <i class="fa-solid fa-bars"></i>
+      <i class="fa-solid fa-ellipsis"></i><span class="menu-more">More</span>
     </button>
   </header>
 
-  <!-- sidebar on desktop, slide-down panel on phone / tablet -->
+  <!-- sidebar on desktop, slide-down panel on phones and tablets -->
   <aside class="sidebar" id="sidebar">
     <a class="logo logo--side" href="#">food sense</a>
 
     <nav class="nav">
-      <a href="#"><i class="fa-solid fa-utensils"></i><span>Tutorials</span></a>
-      <a href="#"><i class="fa-solid fa-book-open"></i><span>Blog</span></a>
-      <a href="#"><i class="fa-solid fa-clipboard-check"></i><span>To do List</span></a>
+      <a href="#"><i class="fa-solid fa-book-open"></i><span>Browse</span></a>
+      <a href="#"><i class="fa-solid fa-list"></i><span>My Lists</span></a>
+      <a href="#"><i class="fa-solid fa-tag"></i><span>Recipes</span></a>
       <a href="#"><i class="fa-solid fa-camera"></i><span>Portfolio</span></a>
       <a href="#"><i class="fa-solid fa-circle-info"></i><span>About</span></a>
     </nav>
 
     <section class="side-block">
-      <h2 class="side-title">Latest Tweet</h2>
-      <a class="pill" href="#"><i class="fa-brands fa-twitter"></i>Join the Conversation</a>
+      <h2 class="side-title">Let's Stay in Touch</h2>
+      <p class="side-text">Sign up for our newsletter to receive delicious recipes and more, delivered weekly to your inbox.</p>
+      <input class="side-input" type="email" placeholder="Email address" aria-label="Email address">
+      <a class="join" href="#">Join &rsaquo;</a>
     </section>
 
     <section class="side-block">
-      <h2 class="side-title">Let's Be Friends!</h2>
-      <p class="side-text">Be socially fresh, yummy conversations, and more. Here are 4 friends.</p>
-      <a class="pill" href="#"><i class="fa-brands fa-facebook-f"></i>Join the Conversation</a>
+      <h2 class="side-title">Popular Posts</h2>
+      <ul class="popular">
+        <li><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=120&amp;q=70" alt=""><a href="#">Nana's Spiced Meatballs</a></li>
+        <li><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=120&amp;q=70" alt=""><a href="#">Summer Greek Salad</a></li>
+        <li><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=120&amp;q=70" alt=""><a href="#">Spicy Shrimp Tacos</a></li>
+        <li><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=120&amp;q=70" alt=""><a href="#">Rosemary Potato Salad</a></li>
+      </ul>
+      <a class="viewall" href="#">View all posts &raquo;</a>
     </section>
   </aside>
 
@@ -56,8 +79,9 @@
     <section class="hero">
       <div class="hero-media">
         <img id="heroImg" class="hero-img"
-             src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1400&amp;q=80"
-             alt="A bowl of pasta with tomatoes and herbs">
+             src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1400&amp;q=80"
+             alt="A bowl of fresh food on a blue table">
+        <h1 class="hero-title" id="heroTitle">Serve the Best</h1>
         <div class="dots" id="dots">
           <button class="dot is-active" aria-label="Slide 1"></button>
           <button class="dot" aria-label="Slide 2"></button>
@@ -65,19 +89,24 @@
           <button class="dot" aria-label="Slide 4"></button>
         </div>
       </div>
-      <div class="hero-caption">
-        <h1 id="heroTitle">What's Cooking?</h1>
-        <p id="heroText">Browse our gallery for dependably delicious recipes.</p>
-      </div>
+      <p class="hero-sub" id="heroText">Satisfy family &amp; friends with easy, delicious recipes.</p>
     </section>
+
+    <!-- tabs, tablet and up -->
+    <nav class="tabs" id="tabs">
+      <a class="tab is-active" href="#">Featured</a>
+      <a class="tab" href="#">Popular</a>
+      <a class="tab" href="#">Summer</a>
+      <a class="tab" href="#">Quick &amp; Easy</a>
+    </nav>
 
     <!-- newsletter -->
     <section class="newsletter">
       <i class="fa-regular fa-envelope"></i>
-      <p>Sign up for our newsletter to receive a handpicked selection of the best stories, recipes, and more, delivered weekly to your inbox.</p>
+      <p>Sign up for our newsletter to receive delicious recipes and more, delivered weekly to your inbox.</p>
       <form class="newsletter-form" action="#" method="post">
-        <input type="email" placeholder="Email" aria-label="Email">
-        <button type="submit">Subscribe</button>
+        <input type="email" placeholder="Email address" aria-label="Email address">
+        <a class="join" href="#">Join &rsaquo;</a>
       </form>
     </section>
 
@@ -85,46 +114,47 @@
     <section class="cards">
 
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&amp;q=80" alt="A colourful summer salad bowl">
-        <h3><a href="#">2012 <i class="fa-solid fa-seedling"></i><i class="fa-solid fa-seedling"></i>: Best Summer Cookbooks</a></h3>
-        <p>Works the best of the season coming, from farms and gardens. Not your typical, or expensive collection of 18 summer cookbooks.</p>
-        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600&amp;q=80" alt="A bowl of spiced meatballs">
+        <h3><a href="#">Nana's Spiced Meatballs</a></h3>
+        <p class="date">May 15, 2012</p>
+        <p class="excerpt">Nana's little fragrant meatballs are easy to make and are a total crowd pleaser. Great over pasta or mashed potatoes.</p>
+        <p class="read"><a href="#">Read</a> <i class="fa-solid fa-comment"></i></p>
       </article>
 
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&amp;q=80" alt="A plate of roasted vegetables">
-        <h3><a href="#">How to Make Vegetable Chips</a></h3>
-        <p>A bowl a month ago, I ate almost an entire bowl of blue chips. My brother and I were winding our movies in the munchies, and there very thoughtfully prepared vegan.</p>
-        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&amp;q=80" alt="A summer salad bowl">
+        <h3><a href="#">Summer Greek Salad with Lemony Vinaigrette</a></h3>
+        <p class="date">May 15, 2012</p>
+        <p class="excerpt">So much color and fresh flavor! Make it a meal with chicken or fish, or serve it as a perfect side.</p>
+        <p class="read"><a href="#">Read</a> <i class="fa-solid fa-comment"></i></p>
       </article>
 
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&amp;q=80" alt="Plates of food on a wooden table">
-        <h3><a href="#">Join us on Pinterest!</a></h3>
-        <p>If I could curate a cookbook for you, this would be it.</p>
-        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&amp;q=80" alt="A plate of spicy shrimp tacos">
+        <h3><a href="#">Spicy Shrimp Tacos</a></h3>
+        <p class="date">May 15, 2012</p>
+        <p class="excerpt">Spicy, fresh and fast. Add avocado and a squeeze of lime for the perfect taco night.</p>
+        <p class="read"><a href="#">Read</a> <i class="fa-solid fa-comment"></i></p>
       </article>
 
       <article class="card">
-        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&amp;q=80" alt="A rustic table of vegetables and eggs">
-        <h3><a href="#">Recipes from a Sunday Supper</a></h3>
-        <p>I could and figure out what to do with this discarded claim of "that Cake that I brought home from this so-called "Sunday Supper", eat them slowly, a little bit.</p>
-        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&amp;q=80" alt="A table of rosemary potato salad">
+        <h3><a href="#">Rosemary Potato Salad</a></h3>
+        <p class="date">May 15, 2012</p>
+        <p class="excerpt">Tender potatoes with rosemary and lemon. Perfect for BBQs, picnics, or any time you need a make-ahead side.</p>
+        <p class="read"><a href="#">Read</a> <i class="fa-solid fa-comment"></i></p>
       </article>
 
     </section>
 
     <!-- footer -->
     <footer class="footer">
-      <div class="footer-left">
-        <p class="footer-links"><span>Proudly Stylisly.</span> <a href="#">Terms of Use</a> | <a href="#">Contact</a></p>
-        <p class="copyright">&copy; 2012 Food Sense. All rights reserved.</p>
-      </div>
-      <div class="footer-social">
-        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
-        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="#" aria-label="Follow" class="at"><i class="fa-solid fa-at"></i></a>
-      </div>
+      <p class="copyright">&copy; 2012 Food Sense. All rights reserved.</p>
+      <nav class="footer-links">
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Contact</a>
+      </nav>
     </footer>
 
   </main>
