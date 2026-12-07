@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Sense</title>
+
+<!-- Font Awesome from a CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- script font for the round logo -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- top bar: only on phone / tablet -->
+  <header class="topbar">
+    <a class="logo logo--sm" href="#">food sense</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- sidebar on desktop, slide-down panel on phone / tablet -->
+  <aside class="sidebar" id="sidebar">
+    <a class="logo logo--side" href="#">food sense</a>
+
+    <nav class="nav">
+      <a href="#"><i class="fa-solid fa-utensils"></i><span>Tutorials</span></a>
+      <a href="#"><i class="fa-solid fa-book-open"></i><span>Blog</span></a>
+      <a href="#"><i class="fa-solid fa-clipboard-check"></i><span>To do List</span></a>
+      <a href="#"><i class="fa-solid fa-camera"></i><span>Portfolio</span></a>
+      <a href="#"><i class="fa-solid fa-circle-info"></i><span>About</span></a>
+    </nav>
+
+    <section class="side-block">
+      <h2 class="side-title">Latest Tweet</h2>
+      <a class="pill" href="#"><i class="fa-brands fa-twitter"></i>Join the Conversation</a>
+    </section>
+
+    <section class="side-block">
+      <h2 class="side-title">Let's Be Friends!</h2>
+      <p class="side-text">Be socially fresh, yummy conversations, and more. Here are 4 friends.</p>
+      <a class="pill" href="#"><i class="fa-brands fa-facebook-f"></i>Join the Conversation</a>
+    </section>
+  </aside>
+
+  <main class="main">
+
+    <!-- hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img id="heroImg" class="hero-img"
+             src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1400&amp;q=80"
+             alt="A bowl of pasta with tomatoes and herbs">
+        <div class="dots" id="dots">
+          <button class="dot is-active" aria-label="Slide 1"></button>
+          <button class="dot" aria-label="Slide 2"></button>
+          <button class="dot" aria-label="Slide 3"></button>
+          <button class="dot" aria-label="Slide 4"></button>
+        </div>
+      </div>
+      <div class="hero-caption">
+        <h1 id="heroTitle">What's Cooking?</h1>
+        <p id="heroText">Browse our gallery for dependably delicious recipes.</p>
+      </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+      <i class="fa-regular fa-envelope"></i>
+      <p>Sign up for our newsletter to receive a handpicked selection of the best stories, recipes, and more, delivered weekly to your inbox.</p>
+      <form class="newsletter-form" action="#" method="post">
+        <input type="email" placeholder="Email" aria-label="Email">
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- cards -->
+    <section class="cards">
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&amp;q=80" alt="A colourful summer salad bowl">
+        <h3><a href="#">2012 <i class="fa-solid fa-seedling"></i><i class="fa-solid fa-seedling"></i>: Best Summer Cookbooks</a></h3>
+        <p>Works the best of the season coming, from farms and gardens. Not your typical, or expensive collection of 18 summer cookbooks.</p>
+        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&amp;q=80" alt="A plate of roasted vegetables">
+        <h3><a href="#">How to Make Vegetable Chips</a></h3>
+        <p>A bowl a month ago, I ate almost an entire bowl of blue chips. My brother and I were winding our movies in the munchies, and there very thoughtfully prepared vegan.</p>
+        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&amp;q=80" alt="Plates of food on a wooden table">
+        <h3><a href="#">Join us on Pinterest!</a></h3>
+        <p>If I could curate a cookbook for you, this would be it.</p>
+        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&amp;q=80" alt="A rustic table of vegetables and eggs">
+        <h3><a href="#">Recipes from a Sunday Supper</a></h3>
+        <p>I could and figure out what to do with this discarded claim of "that Cake that I brought home from this so-called "Sunday Supper", eat them slowly, a little bit.</p>
+        <p class="meta"><span class="date">May 15, 2012</span> / <a class="read" href="#">Read</a> <i class="fa-solid fa-comment"></i><i class="fa-solid fa-comment"></i></p>
+      </article>
+
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-left">
+        <p class="footer-links"><span>Proudly Stylisly.</span> <a href="#">Terms of Use</a> | <a href="#">Contact</a></p>
+        <p class="copyright">&copy; 2012 Food Sense. All rights reserved.</p>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="Follow" class="at"><i class="fa-solid fa-at"></i></a>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
