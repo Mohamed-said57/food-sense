@@ -1,0 +1,26 @@
+name: fetch images
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download
+        run: |
+          mkdir -p images
+          curl -sL "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1600&q=80&fm=jpg" -o images/hero.jpg
+          curl -sL "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=900&q=80&fm=jpg" -o images/meatballs.jpg
+          curl -sL "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=80&fm=jpg" -o images/greek-salad.jpg
+          curl -sL "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=900&q=80&fm=jpg" -o images/shrimp-tacos.jpg
+          curl -sL "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80&fm=jpg" -o images/potato-salad.jpg
+          ls -l images
+      - name: commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add images
+          git commit -m "Add the page images"
+          git push
