@@ -1,10 +1,10 @@
 # Food Sense
 
-A responsive food-blog page built with plain HTML and CSS. No framework, no build step, no JavaScript, no external libraries.
+A responsive food-blog page built with plain HTML and CSS. No framework, no build step and no JavaScript. Icons come from Font Awesome over its CDN.
 
 ## Files
 
-- `index.html`: the page markup, with the icons as inline SVG
+- `index.html`: the page markup
 - `style.css`: layout, type and the responsive breakpoints
 - `images/`: the five photos the page uses
 
@@ -14,7 +14,7 @@ Open `index.html` in a browser, or serve the folder with any static server.
 
 ## Notes
 
-- Every colour is a custom property declared on `:root`, and the rules use those properties only.
+- Colours are written as plain hex values where they are used.
 - The menu toggle and the tab row work without JavaScript: a checkbox drives the slide-down panel and radio buttons drive the active tab.
 - There are no comments in the source.
 
